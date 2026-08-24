@@ -32,7 +32,7 @@ a{
 
 #display{
     background-color: #f08804;
-    /* display: inline; */
+    display: inline;
     
 
 }
@@ -50,6 +50,43 @@ a{
 }
 input{
     background-color: rgb(225, 81, 81);
+    
+}
+.contentbox{
+     height: 100px;
+     width: 100px;
+     border-width: 5px solid black;
+     display: inline-block;
+      color: #0f1111;
+      
+}
+div{
+    background-color: bisque;
+}
+#content{
+    margin-top: 2px;
+    height: 620px;
+   
+}
+footer{
+    background-color: #0f1111;
+    height: 70px;
+    text-align: center;
+}
+.hakeem{
+    color: blue;
+    font-size: 100px;
+}
+#hello{
+    color: #f08804;
+    font-size: 0.5em;
+}
+#by{
+    color: brown;
+    font-size: 2rem;
+}
+header{
+    margin-top: 0%;
 }
     
 
